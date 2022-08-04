@@ -14,7 +14,7 @@ OR
 (If you have any issues with E11000 , open mongoDB, connect to localhost look to the left of the screen and click on "crepesr" then click on avatars. Head to the Indexes tab and delete the _id_1 index.)
 This should fix your issue and allow you to add characters to your account.
 
-## NOTE YOU NEED TO ADD ALL OF THE CHARACTERS USING THE CONSOLE BEFORE ADDING THEM TO YOUR PARTY
+# NOTE YOU NEED TO ADD ALL OF THE CHARACTERS USING THE CONSOLE BEFORE ADDING THEM TO YOUR PARTY
 
 
 If you do not do this your mongoDB database will become corrupted so just do the 
