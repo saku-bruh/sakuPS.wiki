@@ -1,7 +1,7 @@
 ## SECTION 2 - Map & Character IDs
 
-# How to change Characters:
-In your crepeSR shell type:
+# How to change Characters
+In your CMD shell type:
 
 ```/target [UID]```
 
@@ -21,7 +21,7 @@ If you do not do this your mongoDB database will become corrupted so just do the
 
 ```/avatar add [characterID]``` for every character ID except the 8xxx and 9xxx IDs
 
-# Character IDs (These may or may not change as new CBT versions are released):
+# Character IDs (These may or may not change as new CBT versions are released)
 ```
 "AvatarID": 1001, - March 7th
 "AvatarID": 1002, - Dan Heng
@@ -60,12 +60,12 @@ If you do not do this your mongoDB database will become corrupted so just do the
 "AvatarID": 9998, - ???
 ```
 
-# Map IDs:
+# Map IDs
 MapEntryExcelTable.json
 Which is found in : ```src\data\excel```
 Here you can find planeIDs & floorIDs which you can use to change the scenes
 
-# Changing Maps:
+# Changing Maps
 Go to ```\rc\server\packets``` and edit ```GetCurSceneInfoCsReq.ts```
 
 OR for crepeSR
@@ -73,7 +73,7 @@ OR for crepeSR
 Go to mongoDB Compass and head to:
 crepesr > players > Click on the arrow on the left of ```posData:Object``` and change ```floorID``` and ```planeID``` according to IDs from the ```MapEntryExcelTable.json``` file. Be aware that some IDs may or may not crash your game.
 
-# Editing your Account Level:
+# Editing your Account Level
 
 Open mongoDB and head to
 
