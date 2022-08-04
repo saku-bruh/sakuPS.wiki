@@ -1,13 +1,13 @@
 # Running Honkai: Star Rail with sakuPS
 
-## SECTION 0 - Links
+## Links
 [Frontrooms Discord](https://discord.gg/wzkuZVTNe8)
 
 [Support Discord](https://discord.gg/sCAC282C)
 
 # Setup & Connecting
 
-A tutorial for setting up and playing on CrepeSR can be found [**here**](https://github.com/Crepe-Inc/CrepeSR/wiki/Setup-&-Connecting)
+A tutorial for setting up and playing on HSR with sakuPS can be found [**here**](https://github.com/saku-bruh/sakuPS/wiki/Setting-up)
 
 # Troubleshooting & Commands
 
