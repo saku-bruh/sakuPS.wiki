@@ -21,7 +21,7 @@ If you do not do this your mongoDB database will become corrupted so just do the
 
 ```/avatar add [characterID]``` for every character ID except the 8xxx and 9xxx IDs
 
-# Character IDs (These may or may not change as new CBT versions are released)
+# Character IDs
 ```
 "AvatarID": 1001, - March 7th
 "AvatarID": 1002, - Dan Heng
@@ -46,7 +46,7 @@ If you do not do this your mongoDB database will become corrupted so just do the
 "AvatarID": 1205, - Blade
 "AvatarID": 1206, - Sushang
 ```
-# (All characters below result in a softlock e.g 8xxx and 9xxx characters DO NOT ADD THESE TO YOUR ACCOUNT)
+(All characters below result in a softlock e.g 8xxx and 9xxx characters DO NOT ADD THESE TO YOUR ACCOUNT)
 ```
 "AvatarID": 8001, - Male MC
 "AvatarID": 8002, - Female MC
