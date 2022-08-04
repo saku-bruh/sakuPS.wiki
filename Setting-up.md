@@ -12,7 +12,7 @@ You need to download the following:
  - MongoDB Compass (https://www.mongodb.com/try/download/compass)
   - MongoDB (https://www.mongodb.com/try/download/community)
 
-###### PART 1: Setting up CrepeSR and the Proxy
+###### PART 1: Setting up sakuPS and the Proxy
 
  Step 1: Download MongoDB Compass from the link above. Afterwards start the app and click on the "Connect" button. You can minimized the app afterwards.
 
