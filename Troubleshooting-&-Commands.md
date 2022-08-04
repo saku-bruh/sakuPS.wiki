@@ -60,12 +60,12 @@ If you do not do this your mongoDB database will become corrupted so just do the
 "AvatarID": 9998, - ???
 ```
 
-###### PART 2: Map IDs
+###### PART 3: Map IDs
 MapEntryExcelTable.json
 Which is found in : ```src\data\excel```
 Here you can find planeIDs & floorIDs which you can use to change the scenes
 
-###### PART 3: Changing Maps
+###### PART 4: Changing Maps
 Go to ```\rc\server\packets``` and edit ```GetCurSceneInfoCsReq.ts```
 
 OR for crepeSR
@@ -73,7 +73,7 @@ OR for crepeSR
 Go to mongoDB Compass and head to:
 crepesr > players > Click on the arrow on the left of ```posData:Object``` and change ```floorID``` and ```planeID``` according to IDs from the ```MapEntryExcelTable.json``` file. Be aware that some IDs may or may not crash your game.
 
-###### PART 4: Editing your Account Level
+###### PART 5: Editing your Account Level
 
 Open mongoDB and head to
 
